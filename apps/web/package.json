@@ -1,0 +1,34 @@
+{
+  "name": "@clubos/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@clubos/core": "workspace:*",
+    "@clubos/sport-american-football": "workspace:*",
+    "@clubos/sport-baseball": "workspace:*",
+    "@clubos/sport-basketball": "workspace:*",
+    "@clubos/sport-cricket": "workspace:*",
+    "@clubos/sport-ice-hockey": "workspace:*",
+    "@clubos/sport-soccer": "workspace:*",
+    "next": "15.5.29",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
